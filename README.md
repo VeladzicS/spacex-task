@@ -70,3 +70,4 @@ The favorites page already works offline (localStorage). The challenge is that N
 - Favorites are per-browser — no cross-device sync
 - Compare limited to 2 launches
 - No tests — would add Vitest for facades/utils and Playwright for e2e flows
+- With more time I would focus more on UI/UX, improving the look on mobile devices and more QA testing
